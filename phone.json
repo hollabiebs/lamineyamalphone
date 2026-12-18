@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "id": "8fa881c1-742e-4864-ac3b-6747cfd51dd6",
+  "title": "Lamine iPhone 8",
+  "owner": "Lamine iPhone 8",
+  "ownerAvatar": "assets/1.jpg",
+  "theme": "dark",
+  "homeIconColor": "#ff00ff",
+  "wallpaper": null,
+  "wallpaperStyle": "aurora",
+  "clock": "05:05",
+  "date": "2026-11-01",
+  "clockMode": "fixed",
+  "lockTextTone": "light",
+  "lockClockOpacity": 1,
+  "lockWallpaperTransform": {
+    "x": 50,
+    "y": 50,
+    "scale": 1
+  },
+  "homeWallpaperTransform": {
+    "x": 0,
+    "y": 50,
+    "scale": 1
+  },
+  "homeWallpaperEffects": {
+    "blur": 0,
+    "opacity": 1
+  },
+  "lockCode": "6767",
+  "lockWallpaper": "assets/2.jpg",
+  "homeWallpaper": "assets/3.jpg",
+  "lockWallpaperStyle": "aurora",
+  "homeWallpaperStyle": "aurora",
+  "showApps": {
+    "messages": true,
+    "contacts": true,
+    "photos": true,
+    "notes": true,
+    "music": true,
+    "calendar": true,
+    "diary": true,
+    "scrapbook": true,
+    "sns": true
+  },
+  "appLayout": {
+    "home": [
+      "contacts",
+      "messages",
+      "photos",
+      "notes",
+      "calls",
+      "browser",
+      "instory",
+      "music"
+    ],
+    "dock": [
+      "sns",
+      "scrapbook",
+      "diary",
+      "calendar"
+    ]
+  },
+  "homePageCount": 2,
+  "homeAppPages": {
+    "calls": 0,
+    "music": 0,
+    "diary": 1,
+    "calendar": 1,
+    "scrapbook": 1,
+    "notes": 0,
+    "photos": 0,
+    "sns": 0,
+    "contacts": 0,
+    "messages": 0,
+    "browser": 0
+  },
+  "homeSlots": {
+    "messages": 9,
+    "contacts": 8,
+    "photos": 10,
+    "notes": 11,
+    "music": 15,
+    "calls": 12,
+    "instory": 14,
+    "browser": 13
+  },
+  "widgets": [
+    {
+      "id": "e959a8f9-66a3-4917-9aa1-2109a4143146",
+      "type": "photo",
+      "size": "2x2",
+      "slot": 2,
+      "src": "assets/165.jpg",
+      "style": "fill",
+      "caption": "",
+      "transform": {
+        "x": 71,
+        "y": 50,
+        "scale": 1.4
+      }
+    },
+    {
+      "id": "656816b6-2bac-4b51-abd5-9904f7c6f1b9",
+      "type": "photo",
+      "size": "2x2",
+      "slot": 0,
+      "src": "assets/166.jpg",
+      "style": "fill",
+      "caption": "",
+      "transform": {
+        "x": 50,
+        "y": 19,
+        "scale": 1
+      }
+    },
+    {
+      "id": "b53aa494-d38f-4a14-87d3-640e905878ee",
+      "type": "photo",
+      "size": "4x2",
+      "slot": 16,
+      "src": "assets/167.jpg",
+      "style": "fill",
+      "caption": "",
+      "transform": {
+        "x": 74,
+        "y": 38,
+        "scale": 1.2
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "a3d7651b-410d-447e-a846-f978b9616b3c",
+      "name": "pau😚",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/4.jpg"
+    },
+    {
+      "id": "a235adb7-86e7-464d-83bd-fd6ac0b40619",
+      "name": "el tonto de gavi",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/5.png"
+    },
+    {
+      "id": "2ca58341-e451-4fe0-914b-2820b9a4850b",
+      "name": "ALE💯",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/6.jpg"
+    },
+    {
+      "id": "3d15a0b4-64b0-4f5c-b876-cd4a0f56663e",
+      "name": "⚠️NO CONTESTES ",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/7.jpg"
+    },
+    {
+      "id": "0b21c51b-998c-4bbd-8382-d2e16385ebeb",
+      "name": "mama💕",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/8.jpg"
+    },
+    {
+      "id": "a55aca05-1ef0-4b9a-ac4c-27258ce13f17",
+      "name": "quevedo fanboy ",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/9.jpg"
+    },
+    {
+      "id": "90ef417d-9fca-4a1a-b02d-3af110eae2e7",
+      "name": "ferran el pajas",
+      "subtitle": "",
+      "phone": "",
+      "favorite": false,
+      "avatar": "assets/10.jpg"
+    }
+  ],
+  "threads": [
+    {
+      "id": "c6ca7151-ecc7-4947-bd41-517a44669bdb",
+      "contactId": "a235adb7-86e7-464d-83bd-fd6ac0b40619",
+      "messages": [
+        {
+          "id": "0f17c87e-937b-4262-adce-4fa32f4d624c",
+          "kind": "d
